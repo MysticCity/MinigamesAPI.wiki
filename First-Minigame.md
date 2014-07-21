@@ -22,7 +22,7 @@ public class Main extends JavaPlugin {
 
 
 
-The next step would be allowing to overwrite arena functions for our needs, so let's add custom arena loading and a custom IArena class. (this example is taking from the [MGAPI-Test plugin](https://github.com/MC-Minigames/MinigamesAPI-Test))
+The next step would be allowing to overwrite arena functions for our needs, so let's add custom arena loading and a custom IArena class. (this example is taken from the [MGAPI-Test plugin](https://github.com/MC-Minigames/MinigamesAPI-Test))
 
 ``` Java
 public class Main extends JavaPlugin {
