@@ -1,0 +1,25 @@
+Sub-Command | Description
+--------|-----------
+setspawn [arena]|Sets the player spawn
+setlobby [arena]|Sets the waiting lobby
+setmainlobby|Sets the main lobby (join signs are here)
+setbounds [arena] [low/high]|Sets the boundaries (not needed for all minigames)
+savearena [arena]|Saves the arena
+setmaxplayers [arena] [amount]|
+setminplayers [arena] [amount]|
+setarenavip [arena] [true/false]|Sets the arena vip only or not
+join [arena]|
+leave|
+start [arena]|Force-start the arena
+stop [arena]|Force-stop the arena
+stopall|
+removearena [arena]|Deletes an arena
+removespawn [arena] [index]|Removes a spawn at given index (e.g. you have two spawns and want to remove one, use 1 as index)
+setenabled [arena] [true/false]|
+setshowscoreboard [arena] [true/false]|Sets whether to show scoreboard in the arena or not
+reset [arena]|Force-reset the arena
+setauthor [arena] [author]|Sets the author of the map (will be displayed at each join in the arena)
+leaderboards|Shows Points/wins leaderboards
+list|Lists all arenas
+reload|Reloads all configs
+help|
