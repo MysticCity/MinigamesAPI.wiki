@@ -6,4 +6,4 @@
 
 [First Minigame](https://github.com/instance01/MinigamesAPI/wiki/First-Minigame)
 
-All Components / Examples
+[Complex minigames / All Components](https://github.com/instance01/MinigamesAPI/wiki/Complex-minigames---All-components)
