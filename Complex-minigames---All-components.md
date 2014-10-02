@@ -14,7 +14,7 @@ Function | Explanation
 `void started()`| Called when the game finally started, that's an empty function just to be overriden when you need functions to be run after the game started
 `void stop()`| Called when the arena is stopped because someone won or all left or it was forced by command
 `void reset()`| Called from the stop function to regenerate the arena map if needed
-`void onEliminated(String playername)`| Called when someone is eleminiated by any means (death, fallen to void)
+`void onEliminated(String playername)`| Called when someone is eliminated by any means (death, fallen to void)
 
 
 There's more to come here!
