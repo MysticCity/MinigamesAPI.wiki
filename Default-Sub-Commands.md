@@ -15,10 +15,11 @@ stop [arena]|Force-stop the arena
 stopall|
 removearena [arena]|Deletes an arena
 removespawn [arena] [index]|Removes a spawn at given index (e.g. you have two spawns and want to remove one, use 1 as index)
-setenabled [arena] [true/false]|
+setenabled [arena] [true/false]| If set to false players won't be able to join the arena (good for maintenance)
 setshowscoreboard [arena] [true/false]|Sets whether to show scoreboard in the arena or not
 reset [arena]|Force-reset the arena
 setauthor [arena] [author]|Sets the author of the map (will be displayed at each join in the arena)
+setauthor [arena] [author]|Sets the description of the map (will be displayed at each join in the arena)
 leaderboards|Shows Points/wins leaderboards
 list|Lists all arenas
 reload|Reloads all configs
