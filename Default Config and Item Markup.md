@@ -72,7 +72,7 @@ To add up multiple items, just seperate them with a semicolon: 35:14#DAMAGE_ALL:
 ## Potion Effects
 
 
-Same as crackshot, just add a **potioneffect:<potioneffect>**. If you want to edit the duration or level: **potioneffect:ABSORPTION:99999#2**. **:99999** is the duration, **#1** is the level.
+Same as crackshot, just add a **potioneffect:[potioneffect]**. If you want to edit the duration or level: **potioneffect:ABSORPTION:99999#2**. **:99999** is the duration, **#1** is the level.
 
 
 
