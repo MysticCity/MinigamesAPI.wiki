@@ -59,10 +59,10 @@ So that'd be a stack of red wool: 35:14*64
 To add enchantments, add a **#enchantmentname:level** behind the id:data. Example of a stack of red wool with sharpness 2: 35:14#DAMAGE_ALL:2*64
 
 
-You can see all enchantments at http://jd.bukkit.org/rb/apidocs/org/bukkit/enchantments/Enchantment.html.
+You can see all enchantments at http://jd.bukkit.org/rb/apidocs/org/bukkit/enchantments/Enchantment.html and all PotionEffects at http://jd.bukkit.org/rb/apidocs/org/bukkit/potion/PotionEffectType.html.
 
 
-You can also use crackshot guns, e.g. **crackshot:python**.
+You can also use crackshot guns, e.g. **crackshot:python**, and potioneffects, e.g. **potioneffect:ABSORPTION**.
 
 
 To add up multiple items, just seperate them with a semicolon: 35:14#DAMAGE_ALL:2*64;246*1
