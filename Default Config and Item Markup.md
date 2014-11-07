@@ -69,6 +69,9 @@ To add up multiple items, just seperate them with a semicolon: 35:14#DAMAGE_ALL:
 
 
 
+You can also give the item a displayname: 35:14*64=NAME would be a red stack of wool with the name "NAME".
+
+
 ## Potion Effects
 
 
