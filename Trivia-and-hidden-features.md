@@ -12,3 +12,4 @@
 * You can add a custom lobby item with a custom command in the main config.
 * [Arcade.java](https://github.com/instance01/MinigamesAPI/blob/master/API/src/main/java/com/comze_instancelabs/minigamesapi/arcade/Arcade.java) was going to hold part of the Arcade code, but I ended up having everything in ArcadeInstance.java. Thus [Arcade.java](https://github.com/instance01/MinigamesAPI/blob/master/API/src/main/java/com/comze_instancelabs/minigamesapi/arcade/Arcade.java) is useless.
 * There's full CrackShot and PotionEffect support for kits!
+* Most messages support multiline, just add a semicolon `;`: Line1;Line2;Line3
