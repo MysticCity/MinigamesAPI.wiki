@@ -23,6 +23,8 @@ setauthor [arena] [author]|Sets the description of the map (will be displayed at
 leaderboards|Shows Points/wins leaderboards
 list|Lists all arenas
 reload|Reloads all configs
+stats|Shows your statistics
+setspecspawn [arena]|Optionally set a spectator spawn
 setlobbybounds [arena] [low/high]|Optionally set lobby boundaries
 setspecbounds [arena] [low/high]|Optionally set extra spectator boundaries (if you don't want spectators to use the default ones)
 help|Shows the help
