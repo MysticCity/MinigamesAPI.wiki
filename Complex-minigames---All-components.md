@@ -1,3 +1,5 @@
+----- (wiki is still under construction) ----- (original wiki)
+
 Now to create minigames that actually have some content in them and aren't just a raw arena system with enabled pvp we'll need to override the default Arena class as this API doesn't work like the Bukkit API with Events. It's as easy though if you know how overrides work.
 
 
