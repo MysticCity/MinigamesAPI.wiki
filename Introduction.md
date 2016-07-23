@@ -1,3 +1,5 @@
+----- (wiki is still under construction) ----- (original wiki)
+
 I created the MinigamesAPI because it got boring to copy about 900 lines of code of my current arena system into each new project and alter it to my needs in a self repeating workflow. And that's pretty much all there is to say. The API (if one could call it so) is mainly based on overriding the Arena class, in rare cases other components like ArenaSetup or ArenaScoreboard. Pretty much everything gets handled in the API, you only need to change things like kits and add the core of your minigame idea.
 
 
