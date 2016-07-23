@@ -1,3 +1,5 @@
+----- (wiki is still under construction) ----- (original wiki)
+
 Sub-Command | Description
 --------|-----------
 setspawn [arena]|Sets the player spawn
