@@ -3,7 +3,7 @@ Welcome to the MinigamesAPI wiki!
 ## Contents
 
 * [Installation](Installation)
-* [Usage](Usage)
+* [User-Guide](User-Guide)
 * [Admin-Guide](Admin-Guide)
 * [Development](Development)
 
