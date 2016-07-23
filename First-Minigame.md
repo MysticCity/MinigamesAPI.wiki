@@ -1,3 +1,5 @@
+----- (wiki is still under construction) ----- (original wiki)
+
 So, let's create our first minigame with this API then.
 
 First off, setup a new project in eclipse as seen [here](https://github.com/instance01/MinigamesAPI/wiki/Eclipse-Setup).
