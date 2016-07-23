@@ -1,6 +1,14 @@
-## MinigamesAPI
+Welcome to the MinigamesAPI wiki!
 
-### Contents
+## Contents
+
+* [Installation](Installation)
+* [Usage](Usage)
+* [Admin-Guide](Admin-Guide)
+* [Development](Development)
+
+----- (wiki is still under construction)
+----- (original wiki)
 
 [Introduction](https://github.com/instance01/MinigamesAPI/wiki/Introduction)
 
