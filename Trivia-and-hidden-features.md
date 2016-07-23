@@ -1,3 +1,5 @@
+----- (wiki is still under construction) ----- (original wiki)
+
 * MinigamesLib will output the current server package version in red in the console when starting the server. Example: "Loaded MinigamesAPI. We're on v1_7_R4."
 * You'll join a random arena when doing `/<cmd> join` without specifying an arena. Actually there's an extra random sign included for that, too, just write `random` instead of the arena on the second line.
 * You can get debug info about a player with `/mapi info <player>`. It'll show all arenas the player is registered in by MinigamesLib and whether he's spectator or not.
