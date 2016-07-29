@@ -11,3 +11,36 @@ There are multiple ways to join your favorite minigame.
 ### Click a minigame sign
 
 Your Administrator can create signs that are connected to the minigames.
+
+![Join signs](https://raw.githubusercontent.com/MCE-Plugins/MinigamesAPI/master/wiki/images/join-signs.png)
+This image shows some join signs. However this is the default layout. Administrators can customize the layout. If you do not find the join icons please ask the server administrator/ support and do not open an issue.
+* green color means: you can join the game
+* red color means: there is already a game in progress
+* yellow color means: the current game was finished and the arena is restarting
+
+Right clicking one of the join sign lets you join the waiting lobby of this game arena.
+
+### Use the join command
+
+A second way to join is to use the join command. In chat console simply type (example is for MGSnake):
+
+> /sc join 
+
+It will automatically let you join the next free waiting lobby.
+
+If you add the name of the arena as an argument you can choose your favorite arena:
+
+> /sc join snake1
+
+### Party invites
+
+The third way is specialized to play with your friends.
+
+One player (called "leader1") has to create a party with following chat command by inviting the first friend (called "myfriend1"):
+
+> /party invite myfriend1
+
+Thus the player inviting the others becomes the party leader. The Player "myfriend1" can accept the invitation by entering the following chat command:
+
+> /party accept leader1
+
