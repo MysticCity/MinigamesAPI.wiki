@@ -65,7 +65,7 @@ The first location you are ported to is the waiting lobby.
 Here you will have to wait for other players to join the game. Each arena has a minimum amount of players that need to join before starting the game. The reason is simple: Playing alone is not that funny and in some arenas it does not make any sense because you cannot win or loose.
 
 ![Waiting lobby](https://raw.githubusercontent.com/MCE-Plugins/MinigamesAPI/master/wiki/images/waiting-lobby.png)
-You will find a custom inventory within the waiting lobby. The first icon (nether star) lets you choose the "game class" (more about classes later). The second icon (smaragd) lets you buy items in a custom shop. The last icon (redstone block) lets you leave the game and arena.
+You will find a custom inventory within the waiting lobby. The first icon (nether star) lets you choose the "game class" (more about classes later). The second icon (emerald) lets you buy items in a custom shop. The last icon (redstone block) lets you leave the game and arena.
 
 As soon as there are enough players the server will start the lobby count down (per default 30 seconds). You will find chat messages and you experience bar will show up the remaining seconds.
 
