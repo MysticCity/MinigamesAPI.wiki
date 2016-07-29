@@ -97,6 +97,7 @@ TODO
 
 As soon as the game was finished all players will be ported to the main lobby. This may be the same room you found the join signs or it maybe a different place.
 
+![Join signs](https://raw.githubusercontent.com/MCE-Plugins/MinigamesAPI/master/wiki/images/main-lobby.png)
 Within the main lobby you will gain the awards for participating in the game or for winning the game.
 
 ## Game classes
