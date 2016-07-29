@@ -1,6 +1,6 @@
 # MinigamesAPI-User-Guide
 
-This guide assumes that there are arenas created by an administrator. If you want to learn how to create your own arenas you will have to read our (Admin-Guide)[Admin-Guide].
+This guide assumes that there are arenas created by an administrator. If you want to learn how to create your own arenas you will have to read our [Admin-Guide](Admin-Guide).
 
 ## How to Play
 
@@ -44,3 +44,16 @@ Thus the player inviting the others becomes the party leader. The Player "myfrie
 
 > /party accept leader1
 
+Sub-Command | Description
+--------|-----------
+invite|Creates a new party and invites new players to existing party.
+accept|Accepts an Invitation. This will leave the current party and disband your own party.
+kick|Expulses a party member out of your party.
+list|Lists the party members.
+disband|Disband your party and expulse all invited party members.
+leave|Leave the party you are member of.
+help|Display some description/ help page.
+
+The commands do not have an effect if you are already within a game waiting lobby. Changes on your party will only be respected for the next join.
+
+The party leader can now use either the join command or right click the join sign to let your whole party join the same arena game.
