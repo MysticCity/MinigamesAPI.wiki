@@ -57,3 +57,52 @@ help|Display some description/ help page.
 The commands do not have an effect if you are already within a game waiting lobby. Changes on your party will only be respected for the next join.
 
 The party leader can now use either the join command or right click the join sign to let your whole party join the same arena game.
+
+## Inside the waiting Lobby
+
+The first location you are ported to is the waiting lobby.
+
+Here you will have to wait for other players to join the game. Each arena has a minimum amount of players that need to join before starting the game. The reason is simple: Playing alone is not that funny and in some arenas it does not make any sense because you cannot win or loose.
+
+![Waiting lobby](https://raw.githubusercontent.com/MCE-Plugins/MinigamesAPI/master/wiki/images/waiting-lobby.png)
+You will find a custom inventory within the waiting lobby. The first icon (nether star) lets you choose the "game class" (more about classes later). The second icon (smaragd) lets you buy items in a custom shop. The last icon (redstone block) lets you leave the game and arena.
+
+As soon as there are enough players the server will start the lobby count down (per default 30 seconds). You will find chat messages and you experience bar will show up the remaining seconds.
+
+![Waiting lobby](https://raw.githubusercontent.com/MCE-Plugins/MinigamesAPI/master/wiki/images/game-countdown.png)
+After the lobby count down finished all players will be ported to their spawn points but they are now able to move. The game count down starts (per default 10 seconds) and the game will start as soon as this count down finished.
+
+## Winning the game
+
+Hey, did you expect any secret command how to win the game? Sorry.
+
+![Waiting lobby](https://raw.githubusercontent.com/MCE-Plugins/MinigamesAPI/master/wiki/images/playing-snake.png)
+That is me playing snake for me alone.
+
+To win the game follow the game rules. Be the force with you.
+
+## Leaving the game
+
+To leave the game before the regular finish you can right click the leave signs. Administrators may have created them for you. Or type the chat command:
+
+> /sc leave
+
+Or simply disconnect.
+
+## Spectating the game
+
+TODO
+
+## Back to the main Lobby
+
+As soon as the game was finished all players will be ported to the main lobby. This may be the same room you found the join signs or it maybe a different place.
+
+Within the main lobby you will gain the awards for participating in the game or for winning the game.
+
+## Game classes
+
+Above you read something about game classes.
+
+The minigames api allows games to create something called "classes". This are special setups for players. A class may be something that gives you benefit to other. Maybe for snake you can run faster. But it may give you a disadvantage too. For example for benefit "faster run" you get the disadvantage "no more jumping".
+
+It is up to the game and up to the server administrator which classes are available. Some of the classes require privileges or they cost (virtual) money.
