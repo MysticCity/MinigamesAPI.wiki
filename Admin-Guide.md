@@ -43,7 +43,7 @@ We need a second building. This is called the waiting lobby. After joining the g
 
 Go inside the waiting lobby building and type
 
-> /sc setlobby arena-test
+> /sc setlobby snaketest
 
 You will receive message "Successfully set waiting lobby".
 
@@ -53,11 +53,11 @@ Minigames needs information about the size of the waiting lobby. A low edge of t
 
 So we go to one lower edge of the building and type
 
-> /sc setlobbybounds arena-test low
+> /sc setlobbybounds snaketest low
 
 Now i fly on top of my small waiting lobby building and exactly on the opposite corner. I type:
 
-> /sc setlobbybounds arena-test high
+> /sc setlobbybounds snaketest high
 
 Why do we need this bounds? Minigames-API ensures that the players cannot flee while being in the waiting lobby. If you think of an open field without walls you can set bounds so that the players cannot run away. Minigames-API will kick the players back once they are leaving the waiting lobby bounds.
 
@@ -70,13 +70,13 @@ For Snake we need some playing area, the arena. I create a new rectangular area 
 
 Now I tell the Minigames-API the bounds of our arena. I am going to the first corner and type
 
-> /sc setbounds arena-test low
+> /sc setbounds snaketest low
 
 On the opposite corner and about two blocks up *) I type.
 
-> /sc setbounds arena-test high
+> /sc setbounds snaketest high
 
-*) If you have plugin WorldEdit you can simply type "/up 2". This will create a glass above you and you will from now on stand on a platform. A nice feature to create a higher bound.
+*) If you have plugin WorldEdit you can simply type "//up 2". This will create a glass above you and you will from now on stand on a platform. A nice feature to create a higher bound.
 
 ### Step 2: The Player spawns
 
@@ -87,7 +87,7 @@ As you see I created 14 spawn points. That are many spawns for this small arena 
 
 Now create on each spawn point and type
 
-> /sc setspawn arena-test
+> /sc setspawn snaketest
 
 You will receive message "Sucessfully set spawn 0" etc.
 
@@ -116,13 +116,13 @@ After saving the arena we can create a join sign in our main lobby.
 Simply create a new sign and enter the following lines:
 
 > Snake
-> snake-test
+> snaketest
 
 You will now see a typical join sign. Right clicking will port you in the waiting lobby. As we set the min players to "2" the Minigames-API will now wait for a at leats a second player to join. As an Administrator we only want to test the arena by ourself. We can use the following command as an trick:
 
-> /sc start snake-test
+> /sc start snaketest
 
-This starts the snake-test arena. You are now playing by yourself. No chance to ever leave the aren because there is no opposite player.
+This starts the snaketest arena. You are now playing by yourself. No chance to ever leave the aren because there is no opposite player.
 
 If you want to leave manually either disconnect or type
 
@@ -130,7 +130,7 @@ If you want to leave manually either disconnect or type
 
 or type
 
-> /sc stop snake-test
+> /sc stop snaketest
 
 Thats it. We sucessfully created a snake arena.
 
