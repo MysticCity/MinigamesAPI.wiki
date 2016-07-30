@@ -96,9 +96,13 @@ You will receive message "Sucessfully set spawn 0" etc.
 I now type the following commands (should be self-explained):
 
 > /sc setminplayers snaketest 2
+
 > /sc setmaxplayers snaketest 14
+
 > /sc setauthor snaketest mepeisen
+
 > /sc setdescription snaketest This is some meaningful description
+
 > /sc setdisplayname snaketest TESTING
 
 ### Step 4: Save the arena
