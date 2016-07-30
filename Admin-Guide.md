@@ -164,3 +164,11 @@ TODO
 ### Shop and economy Systems
 
 TODO
+
+### Additional signs
+
+TODO
+
+### Hidden Features
+
+TODO
