@@ -66,7 +66,7 @@ Why do we need this bounds? Minigames-API ensures that the players cannot flee w
 ### Step 1: The arena itself
 
 For Snake we need some playing area, the arena. I create a new rectangular area and build walls.
-![Arena step 1](https://raw.githubusercontent.com/MCE-Plugins/MinigamesAPI/master/wiki/images/admin-arena-step1.png)
+![Arena step 1](https://raw.githubusercontent.com/MCE-Plugins/MinigamesAPI/master/wiki/images/admin-arena-.step1.png)
 
 Now I tell the Minigames-API the bounds of our arena. I am going to the first corner and type
 
@@ -82,7 +82,7 @@ On the opposite corner and about two blocks up *) I type.
 
 Now we will create some spawn points. The spawn points are the locations a player is ported when the match starts. I simply create some stone at the grass level so that we see the spawn points.
 
-![Arena step 2](https://raw.githubusercontent.com/MCE-Plugins/MinigamesAPI/master/wiki/images/admin-arena-step2.png)
+![Arena step 2](https://raw.githubusercontent.com/MCE-Plugins/MinigamesAPI/master/wiki/images/admin-arena-.step2.png)
 As you see I created 14 spawn points. That are many spawns for this small arena but it is only a sow case.
 
 Now create on each spawn point and type
