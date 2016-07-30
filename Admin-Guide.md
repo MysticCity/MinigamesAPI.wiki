@@ -120,6 +120,7 @@ After saving the arena we can create a join sign in our main lobby.
 Simply create a new sign and enter the following lines:
 
 > Snake
+
 > snaketest
 
 You will now see a typical join sign. Right clicking will port you in the waiting lobby. As we set the min players to "2" the Minigames-API will now wait for a at leats a second player to join. As an Administrator we only want to test the arena by ourself. We can use the following command as an trick:
