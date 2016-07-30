@@ -117,7 +117,7 @@ There will be a successfull message.
 
 After saving the arena we can create a join sign in our main lobby.
 
-Simply create a new sign and enter the following lines:
+Simply create a new sign and enter the following lines (first and second line, the third and fourth line will be empty):
 
 > Snake
 
