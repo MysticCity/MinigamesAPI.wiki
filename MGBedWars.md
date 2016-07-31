@@ -4,7 +4,7 @@
 
 BedWars is some kind of arcade "build and fight" game.
 
-After spawning you are typically inside your home base. Some kind of building or similar things. As long as your bed is there you will respawn. You losse if you die and your bed was destroyed because you cannot respwn any more. Of course you will if all enemy beds are destroyed and all enemies are killed.
+After spawning you are typically inside your home base. Some kind of building or similar things. As long as your bed is there you will respawn. You loose if you die and your bed was destroyed because you cannot respwn any more. Of course you will if all enemy beds are destroyed and all enemies are killed.
 
 You can gather three Kind of resources: clay, iron and gold. Typically you only have a clay and iron spot within your home base. You need to get to the mid of the map (or any other place the administrator created for you). Ther you will find the gold spots.
 
