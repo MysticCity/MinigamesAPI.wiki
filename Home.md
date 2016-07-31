@@ -60,4 +60,4 @@ Welcome to the MinigamesAPI wiki!
 * [Permissions](Permissions wiki)
 * [VIP-Mode](VIP)
 * [Holograms](Holograms)
-* [Configuration files}(Default-Config-and-Item-Markup)
+* [Configuration files](Default-Config-and-Item-Markup)
