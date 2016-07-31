@@ -9,7 +9,7 @@ Welcome to the MinigamesAPI wiki!
 
 ## Games (under progress)
 
-* [MGBedWars](MGBedWars) (under Progress)
+* [MGBedWars](MGBedWars)
 * [MGColorMatch](MGColorMatch) (under Progress)
 * [MGConquer](MGConquer) (under Progress)
 * [MGCaptureTheFlag](MGCaptureTheFlag) (under Progress)
