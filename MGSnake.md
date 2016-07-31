@@ -38,7 +38,7 @@ All Signs have to use "snake" as minigame name.
 ## Configuration files
 
 File | Path | Default Value | Description
---------|--------|-----------
+--------|--------|-----------|-------------
 config.yml|config.powerup_spawn_percentage|5|Random percentage for power up spawns. Higher values increase the amount of gold/iron boots that are spawned.
 config.yml|config.players_invisible|true|Flag to control if the players get invisble or if they are seen during matches.
 arenas.yml|arenas.<name>.useSheeps|true|Flag to control the type of snake. True means "use sheeps" and false means "use wool".
