@@ -50,7 +50,7 @@ leave|-|leave the current arena
 list|-|Lists all arenas
 leaderboards|-|Shows Points/wins leaderboards (first 10 wins)
 leaderboards [count]|-|Shows Points/wins leaderboards (first xx wins)
-leaderboards [wins|losses] [count]|-|Shows Points/wins leaderboards (first xx wins or losses)
+leaderboards [wins/losses] [count]|-|Shows Points/wins leaderboards (first xx wins or losses)
 lb|-|Alias for leaderboards
 stats|-|Shows your statistics
 setkit [kit]|-|Use the given kit
