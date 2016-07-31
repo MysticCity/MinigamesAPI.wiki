@@ -147,7 +147,7 @@ TODO
 
 ### Default sub commands
 
-TODO
+There are default sub commands that work for any game. They are listed and explained on there own (wiki page)[Default Sub Commands].
 
 ### Bungee support (multi-server)
 
@@ -170,5 +170,9 @@ TODO
 TODO
 
 ### Hidden Features
+
+TODO
+
+### Permissions
 
 TODO
