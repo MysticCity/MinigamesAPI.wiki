@@ -176,3 +176,7 @@ TODO
 ### Permissions
 
 Permissions are described on the [Permissions wikipage](Permissions).
+
+### VIP mode
+
+TODO
