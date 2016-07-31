@@ -5,7 +5,7 @@ Welcome to the MinigamesAPI wiki!
 * [Installation](Installation)
 * [User-Guide](User-Guide)
 * [Admin-Guide](Admin-Guide)
-* [Development](Development)
+* [Development](Development) (under Progress)
 
 ## Games (under progress)
 
