@@ -175,4 +175,4 @@ TODO
 
 ### Permissions
 
-TODO
+Permissions are described on the [Permissions wikipage](Permissions).
