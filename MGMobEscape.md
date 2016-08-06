@@ -61,12 +61,6 @@ All Signs have to use "mobescape" as minigame name.
 
 File | Path | Default Value | Description
 --------|--------|-----------|-------------
-gui.yml|-|-|Contains the trade config for the villager trade menu
-
-### gui.xml in Details
-
-File | Path | Default Value | Description
---------|--------|-----------|-------------
 config.yml|config.mob_name|Dragon|Name of the monster that eats the players.
 config.yml|config.mob_speed|1|Increase to make the monster faster.
 config.yml|config.destroy_radius|10|The block radius destroyed by the monster.
