@@ -41,5 +41,5 @@ File | Path | Default Value | Description
 --------|--------|-----------|-------------
 config.yml|config.powerup_spawn_percentage|5|Random percentage for power up spawns. Higher values increase the amount of gold/iron boots that are spawned.
 config.yml|config.players_invisible|true|Flag to control if the players get invisble or if they are seen during matches.
-arenas.yml|arenas.<name>.useSheeps|true|Flag to control the type of snake. True means "use sheeps" and false means "use wool".
-arenas.yml|arenas.<name>.tickCount|2|The higher the value the more ticks are needed for game action. This influences the amount of item spawns and the speed/size of the snake. Only increase if your server has lags.
+arenas.yml|arenas.[Name].useSheeps|true|Flag to control the type of snake. True means "use sheeps" and false means "use wool".
+arenas.yml|arenas.[Name].tickCount|2|The higher the value the more ticks are needed for game action. This influences the amount of item spawns and the speed/size of the snake. Only increase if your server has lags.
