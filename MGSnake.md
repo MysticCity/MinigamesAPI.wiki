@@ -25,7 +25,7 @@ TODO
 
 All commands are prefixed with "/sc"
 
-See [Default-Sub-Commands](Default-Sub-Commands]
+See [Default-Sub-Commands](Default-Sub-Commands)
 
 There are no special commands for snake.
 
