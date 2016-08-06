@@ -19,7 +19,7 @@ Welcome to the MinigamesAPI wiki!
 * [MGGunGame](MGGunGame) (under Progress)
 * [MGHorseRacingPlus](MGHorseRacingPlus) (under Progress)
 * [MGJumper](MGJumper) (under Progress)
-* [MGMobEscape](MGMobEscape) (under Progress)
+* [MGMobEscape](MGMobEscape)
 * [MGNoteblockBlitz](MGNoteblockBlitz) (under Progress)
 * [MGOITC](MGOITC) (under Progress)
 * [MGSeaBattle](MGSeaBattle) (under Progress)
