@@ -31,7 +31,7 @@ Bedwars has no classes yet.
 
 All commands are prefixed with "/bw"
 
-See [Default-Sub-Commands](Default-Sub-Commands]
+See [Default-Sub-Commands](Default-Sub-Commands)
 
 ### (Administrators) Arena Setup
 
