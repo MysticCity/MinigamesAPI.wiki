@@ -33,7 +33,9 @@ All commands are prefixed with "/bw"
 
 See [Default-Sub-Commands](Default-Sub-Commands)
 
-### (Administrators) Arena Setup
+Sub-Command | Permission | Description
+--------|--------|-----------
+setupbeds [Arena]|setup|Adds beds for given arena to players inventory
 
 Use the "setupbeds <arena>" sub command to create the beds. you will get your beds in your inventory, one for each team color. Place them at the home base of the teams. After placing them you can remove them from inventory.
 
