@@ -13,7 +13,7 @@ Welcome to the MinigamesAPI wiki!
 * [MGColorMatch](MGColorMatch) (under Progress)
 * [MGConquer](MGConquer)
 * [MGCaptureTheFlag](MGCaptureTheFlag) (under Progress)
-* [MGDeathRun](MGDeathRun) (under Progress)
+* [MGDeathRun](MGDeathRun)
 * [MGDestroyer](MGDestroyer) (under Progress)
 * [MGFlyingCars](MGFlyingCars) (under Progress)
 * [MGGunGame](MGGunGame) (under Progress)
