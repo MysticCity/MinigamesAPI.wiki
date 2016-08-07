@@ -16,7 +16,7 @@ While flying try to shoot the other players minecart. Once your minecart gets de
 
 ## Classes
 
-MobEscape has three pre-defines kits corresponding to the special items from above:
+FlyingCars has three pre-defines kits corresponding to the special items from above:
 * default (Player gets one stone hoe and three fire charges)
 * iron (Player gets one iron hoe and five fire charges)
 * diamond (Player gets one diamond hoe and ten fire charges)
