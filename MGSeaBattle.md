@@ -25,6 +25,10 @@ See [Default-Sub-Commands](Default-Sub-Commands)
 
 There are no special commands for sea battle.
 
+### (Administrators) Arena Setup
+
+There is no special setup needed.
+
 ## Signs
 
 The game is internally called "seabattle".
