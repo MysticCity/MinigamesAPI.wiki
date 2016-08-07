@@ -18,7 +18,7 @@ Welcome to the MinigamesAPI wiki!
 * [MGFlyingCars](MGFlyingCars)
 * [MGGunGame](MGGunGame)
 * [MGHorseRacingPlus](MGHorseRacingPlus)
-* [MGJumper](MGJumper) (under progress)
+* [MGJumper](MGJumper) (under progress, target version 1.4.10)
 * [MGMobEscape](MGMobEscape)
 * [MGNoteblockBlitz](MGNoteblockBlitz)
 * [MGOITC](MGOITC)
@@ -27,7 +27,7 @@ Welcome to the MinigamesAPI wiki!
 * [MGSnake](MGSnake)
 * [MGSplegg](MGSplegg)
 * [MGSudoku](MGSudoku) (under progress, target version 1.4.10)
-* [MGTrapdoorSpleef](MGTrapdoorSpleef) (under progress)
+* [MGTrapdoorSpleef](MGTrapdoorSpleef)
 * [MGWarlock](MGWarlock) (under progress)
 * [MGWarlockTactical](MGWarlockTactical) (under progress)
 
