@@ -20,7 +20,7 @@ Welcome to the MinigamesAPI wiki!
 * [MGHorseRacingPlus](MGHorseRacingPlus) (under Progress)
 * [MGJumper](MGJumper) (under Progress)
 * [MGMobEscape](MGMobEscape)
-* [MGNoteblockBlitz](MGNoteblockBlitz) (under Progress)
+* [MGNoteblockBlitz](MGNoteblockBlitz)
 * [MGOITC](MGOITC) (under Progress)
 * [MGSeaBattle](MGSeaBattle) (under Progress)
 * [MGSkyWars](MGSkyWars) (under Progress)
