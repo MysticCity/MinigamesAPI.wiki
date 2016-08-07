@@ -23,7 +23,7 @@ Welcome to the MinigamesAPI wiki!
 * [MGNoteblockBlitz](MGNoteblockBlitz)
 * [MGOITC](MGOITC) (under Progress)
 * [MGSeaBattle](MGSeaBattle) (under Progress)
-* [MGSkyWars](MGSkyWars) (under Progress)
+* [MGSkyWars](MGSkyWars)
 * [MGSnake](MGSnake)
 * [MGSplegg](MGSplegg) (under Progress)
 * [MGSudoku](MGSudoku) (under Progress)
