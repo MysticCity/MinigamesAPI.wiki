@@ -26,6 +26,10 @@ See [Default-Sub-Commands](Default-Sub-Commands]
 
 There is no special setup needed.
 
+Your arena bounds should be at least 5 block high to let it reset correctly.
+
+For small arenas review the config value global_arenas_square_size so that it does not generate note blocks outside the arena.
+
 ## Signs
 
 The game is internally called "noteblockblitz".
@@ -34,4 +38,7 @@ All Signs have to use "noteblockblitz" as minigame name.
 
 ## Configuration files
 
-No additional config.
+File | Path | Default Value | Description
+--------|--------|-----------|-------------
+config.yml|config.global_arenas_square_size|5|Size of the area where noteblocks are generated.
+config.yml|config.max_minutes_per_game|10|Maximum minutes the match is running. As soon as the time exceeded the match is stopped.
