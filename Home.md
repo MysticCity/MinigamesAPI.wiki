@@ -25,7 +25,7 @@ Welcome to the MinigamesAPI wiki!
 * [MGSeaBattle](MGSeaBattle)
 * [MGSkyWars](MGSkyWars)
 * [MGSnake](MGSnake)
-* [MGSplegg](MGSplegg) (under progress)
+* [MGSplegg](MGSplegg)
 * [MGSudoku](MGSudoku) (under progress, target version 1.4.10)
 * [MGTrapdoorSpleef](MGTrapdoorSpleef) (under progress)
 * [MGWarlock](MGWarlock) (under progress)
