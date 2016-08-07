@@ -11,7 +11,7 @@ Welcome to the MinigamesAPI wiki!
 
 * [MGBedWars](MGBedWars)
 * [MGBowBash](MGBowBash)
-* [MGColorMatch](MGColorMatch) (under progress)
+* [MGColorMatch](MGColorMatch) (under progress, target version 1.4.10)
 * [MGConquer](MGConquer)
 * [MGCaptureTheFlag](MGCaptureTheFlag) (under progress, target version 1.4.10)
 * [MGDeathRun](MGDeathRun)
