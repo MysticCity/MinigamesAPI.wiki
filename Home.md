@@ -16,7 +16,7 @@ Welcome to the MinigamesAPI wiki!
 * [MGDeathRun](MGDeathRun)
 * [MGDestroyer](MGDestroyer) (under progress, target version 1.4.10)
 * [MGFlyingCars](MGFlyingCars)
-* [MGGunGame](MGGunGame) (under progress)
+* [MGGunGame](MGGunGame)
 * [MGHorseRacingPlus](MGHorseRacingPlus)
 * [MGJumper](MGJumper) (under progress)
 * [MGMobEscape](MGMobEscape)
