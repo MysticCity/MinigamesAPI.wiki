@@ -15,7 +15,7 @@ Welcome to the MinigamesAPI wiki!
 * [MGCaptureTheFlag](MGCaptureTheFlag) (under Progress)
 * [MGDeathRun](MGDeathRun)
 * [MGDestroyer](MGDestroyer) (under Progress)
-* [MGFlyingCars](MGFlyingCars) (under Progress)
+* [MGFlyingCars](MGFlyingCars)
 * [MGGunGame](MGGunGame) (under Progress)
 * [MGHorseRacingPlus](MGHorseRacingPlus) (under Progress)
 * [MGJumper](MGJumper) (under Progress)
