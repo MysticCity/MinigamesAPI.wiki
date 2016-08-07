@@ -10,6 +10,7 @@ Welcome to the MinigamesAPI wiki!
 ## Games (under progress)
 
 * [MGBedWars](MGBedWars)
+* [MGBowBash](MGBowBash) (under progress)
 * [MGColorMatch](MGColorMatch) (under progress)
 * [MGConquer](MGConquer)
 * [MGCaptureTheFlag](MGCaptureTheFlag) (under progress, target version 1.4.10)
@@ -28,8 +29,8 @@ Welcome to the MinigamesAPI wiki!
 * [MGSplegg](MGSplegg)
 * [MGSudoku](MGSudoku) (under progress, target version 1.4.10)
 * [MGTrapdoorSpleef](MGTrapdoorSpleef)
-* [MGWarlock](MGWarlock) (under progress)
-* [MGWarlockTactical](MGWarlockTactical) (under progress)
+* [MGWarlock](MGWarlock)
+* [MGWarlockTactical](MGWarlockTactical)
 
 ## Wiki pages under Progress
 
