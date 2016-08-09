@@ -25,8 +25,22 @@ minigames.[game].adminspectate|Admins/Support|Force players to lose a game/ join
 minigames.[game].start|Admins/Support|Start an arena
 minigames.[game].stop|Admins/Support|Stop a match
 
-## Available arenapermissions
+## Available arena permissions
 
 Permission| Useful for | Description
 --------|-------|-------------
 minigames.[game].arenas.[arena].vip|Players|Player with this right is a vip on given Arena. In future versions the behaviour of this property will change. See https://github.com/MysticCity/MinigamesAPI/issues/90 for details.
+
+## Customization
+
+You can customize the permission strings. This can be useful if the permission strings conflicts with other minigame libraries.
+
+Config path|Default|Description
+--------|-------|-------------
+config.permissions_prefix|minigames.core|Prefix for all core permissions
+config.permissions_kits_prefix|minigames.core.kits|Prefix for the core kit permissions
+config.permissions_gun_prefix|minigames.core.guns|Prefix for the core gun permissions
+config.permissions_shop_prefix|minigames.core.shopitems|Prefix for the core shop item permissions
+config.permissions_game_prefix|minigames.|Prefix to build the game and arena permissions
+
+
