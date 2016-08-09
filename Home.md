@@ -58,7 +58,7 @@ Welcome to the MinigamesAPI wiki!
 * [Shop and economy](Shop) (under progress)
 * [Sign-Guide](Sign-Guide) (under progress)
 * [Hidden Features](Trivia-and-hidden-features) (under progress)
-* [Permissions](Permissions) (under progress)
+* [Permissions](Permissions)
 * [VIP-Mode](VIP) (under progress)
 * [Holograms](Holograms) (under progress)
 * [Configuration files](Default-Config-and-Item-Markup) (under progress)
