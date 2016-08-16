@@ -12,6 +12,8 @@ Put the jar files into the server's plugin Folder.
 
 The minigames are working without additional setup. However you may need some additional setup for some of the features (f.e. mysql database setup).
 
+NOTICE: If you get the error "UnsupportedClassVersionError" (https://github.com/MysticCity/MinigamesAPI/issues/98) your java is too old. please upgrade to at least java 8
+
 
 ## 3. Commands
 
