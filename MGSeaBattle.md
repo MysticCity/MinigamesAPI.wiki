@@ -27,7 +27,7 @@ There are no special commands for sea battle.
 
 ### (Administrators) Arena Setup
 
-There is no special setup needed.
+The spawns should always be a solid block. Simply place a solid block on the water level. The game will replace it with water as soon as he match starts.
 
 ## Signs
 
