@@ -187,4 +187,4 @@ TODO
 
 ### MySQL-Support
 
-TODO
+Database Support is explained on the [MySQL-Setup wikipage](MySQL-Setup).
