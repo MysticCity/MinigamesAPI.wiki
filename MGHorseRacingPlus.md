@@ -28,7 +28,7 @@ As Long as it is not fully migrated to MinigamesLib please read the [setup chapt
 
 The game is internally called "HorseRacingPlus".
 
-All Signs have to use "[horserace]" as minigame name.
+All Signs have to use "[horserace]" as minigame name. Starting with version 1.14.11 the signs have to use "horserace" as minigame name.
 
 ## Configuration files
 
