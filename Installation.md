@@ -3,6 +3,11 @@
 The minigames releases can be downloaded from [Spigot](https://www.spigotmc.org/resources/minigameslib.23844/).
 You will find the latest development builds as well as releases in [Nexus](http://nexus.xworlds.eu/nexus/content/groups/mce/com/github/MCE-Plugins/Minigames-All/)
 
+* [Latest release of MinigamesLib.jar](http://nexus.xworlds.eu/nexus/service/local/artifact/maven/redirect?r=mce-releases&g=com.github.MCE-Plugins&a=MinigamesLib&v=LATEST)
+* [Latest snapshot of MinigamesLib.jar](http://nexus.xworlds.eu/nexus/service/local/artifact/maven/redirect?r=mce-snapshots&g=com.github.MCE-Plugins&a=MinigamesLib&v=LATEST)
+* [Latest release of Minigames-all.zip](http://nexus.xworlds.eu/nexus/service/local/artifact/maven/redirect?r=mce-releases&g=com.github.MCE-Plugins&a=Minigames-All&v=LATEST&p=zip&c=bin)
+* [Latest snapshot of Minigames-all.zip](http://nexus.xworlds.eu/nexus/service/local/artifact/maven/redirect?r=mce-snapshots&g=com.github.MCE-Plugins&a=Minigames-All&v=LATEST&p=zip&c=bin)
+
 For each minigame you will need at least the MinigamesLib-*.jar and the minigame jar itself. Within the minigames-all Archive from the nexus link above you will find all the games.
 
 
