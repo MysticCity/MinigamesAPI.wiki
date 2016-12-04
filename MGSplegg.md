@@ -20,7 +20,7 @@ Splegg has three pre-defined classes.
 
 ## Commands
 
-All commands are prefixed with "/sb"
+All commands are prefixed with "/sp"
 
 See [Default-Sub-Commands](Default-Sub-Commands)
 
