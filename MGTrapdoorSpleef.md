@@ -18,7 +18,7 @@ The Pro class gives you a stick three times stronger than default stick.
 
 ## Commands
 
-All commands are prefixed with "/tbs"
+All commands are prefixed with "/tds"
 
 See [Default-Sub-Commands](Default-Sub-Commands)
 
