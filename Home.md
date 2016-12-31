@@ -53,13 +53,13 @@ Welcome to the MinigamesAPI wiki!
 
 ### Users
 
-* [Spectating games - users](User-Spectating) (under progress)
+* [Spectating games - users](User-Spectating)
 * [Stats and rewards](Stats) (under progress)
 
 ### Administrators
 
 * [Bungee-Support](Bungee-Support) (under progress)
-* [Spectating games - admins](Admin-Spectating) (under progress)
+* [Spectating games - admins](Admin-Spectating)
 * [Classes - admins](Classes) (under progress)
 * [Shop and economy](Shop) (under progress)
 * [Sign-Guide](Sign-Guide) (under progress)
