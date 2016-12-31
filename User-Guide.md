@@ -91,7 +91,7 @@ Or simply disconnect.
 
 ## Spectating the game
 
-TODO
+The spectating mode is explained on another [Wiki-Page](User-Spectating).
 
 ## Back to the main Lobby
 
