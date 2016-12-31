@@ -155,7 +155,7 @@ TODO
 
 ### Spectators
 
-TODO
+Details about Setup spectating Support is found on another [Wiki page](Admin-Spectating)
 
 ### Classes
 
