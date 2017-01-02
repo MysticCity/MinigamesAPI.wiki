@@ -50,6 +50,6 @@ You can create a spectator sign similar to the join signs. Enter the following l
 
 > snaketest
 
-> spectate
+> spec
 
 This will create a spectator sign. Clicking the sign lets the players join the spectator mode.
