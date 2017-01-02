@@ -47,7 +47,9 @@ To allow users using this command they will Need the "spectate" permission. See 
 You can create a spectator sign similar to the join signs. Enter the following lines on your sign:
 
 > Snake
+
 > snaketest
+
 > spectate
 
 This will create a spectator sign. Clicking the sign lets the players join the spectator mode.
