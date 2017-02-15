@@ -58,7 +58,7 @@ Welcome to the MinigamesAPI wiki!
 
 ### Administrators
 
-* [Bungee-Support](Bungee-Support) (under progress)
+* [Bungee-Support](Bungee-Support)
 * [Spectating games - admins](Admin-Spectating)
 * [Classes - admins](Classes) (under progress)
 * [Shop and economy](Shop) (under progress)
