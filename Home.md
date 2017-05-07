@@ -68,4 +68,4 @@ Welcome to the MinigamesAPI wiki!
 * [VIP-Mode](VIP) (under progress)
 * [Holograms](Holograms) (under progress)
 * [Configuration files](Default-Config-and-Item-Markup) (under progress)
-* [MySQL-Setup](SQL-Setup)
+* [SQL-Setup](SQL-Setup)
