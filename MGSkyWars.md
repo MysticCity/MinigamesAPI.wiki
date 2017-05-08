@@ -76,10 +76,10 @@ After activating both modes the game will first choose a chest and after it the 
 
 #### items Setup (config.chests.xxx.items or config.items.xxx.items)
 
-- Multiple items will be separated by ';'. Example: "261;262" gives you a bow (id 261) and a single arrow (id 262).
-- Using a ':' character after the item id lets you declare the item variant. Exmaple: "1:3" gives you diorite.
-- By using a '*' at the end you can set the item amount. Example: "1*20" gives you 20 stones (id 1).
-- By using a '=' at the end of the item you can create a display name. Example: "262*15=Sniper" creates 15 arrows called 'Sniper'.
-- By using a '#' you can give one or more enchantments to your items.
-- Using a percentage sign at the end of the item lets you declare additional percentage values. This percentage value defaults to 100 (always part of the chest).
-- Enchantments are made of the enchantment name and the level. "262*15#KNOCKBACK:2" gives you a knockback arror of level 2.
+- Multiple items will be separated by '`;`'. Example: "`261;262`" gives you a bow (id 261) and a single arrow (id 262).
+- Using a '`:`' character after the item id lets you declare the item variant. Exmaple: "`1:3`" gives you diorite.
+- By using a '`*`' at the end you can set the item amount. Example: "`1*20`" gives you 20 stones (id 1).
+- By using a '`=`' at the end of the item you can create a display name. Example: "`262*15=Sniper`" creates 15 arrows called 'Sniper'.
+- By using a '`#`' you can give one or more enchantments to your items.
+- Using a '`%`' at the end of the item lets you declare additional percentage values. This percentage value defaults to 100 (always part of the chest).
+- Enchantments are made of the enchantment name and the level. "`262*15#KNOCKBACK:2`" gives you a knockback arror of level 2.
