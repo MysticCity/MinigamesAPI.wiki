@@ -26,8 +26,8 @@ First of all we need a main lobby. This is the place the players are ported afte
 
 I am creating some walls. it is only a show case so I do not care about design and architecture. I will make the main Lobby both, the starting point for players and the main lobby after the game ends.
 
-![Main-Lobby outside](https://raw.githubusercontent.com/MCE-Plugins/MinigamesAPI/master/wiki/images/admin-main-lobby-outside.png)
-![Main-Lobby inside](https://raw.githubusercontent.com/MCE-Plugins/MinigamesAPI/master/wiki/images/admin-main-lobby-inside.png)
+![Main-Lobby outside](https://raw.githubusercontent.com/MysticCity/MinigamesAPI/master/wiki/images/admin-main-lobby-outside.png)
+![Main-Lobby inside](https://raw.githubusercontent.com/MysticCity/MinigamesAPI/master/wiki/images/admin-main-lobby-inside.png)
 Later on we will define the join signs.
 
 Stand somewhere inside the building and type the following command:
@@ -39,7 +39,7 @@ You will receive the message "Successfully set main Lobby."
 ## Creating the waiting lobby
 
 We need a second building. This is called the waiting lobby. After joining the game the players will be ported here and waiting for the game. This building has no door so that players can not run away ;-)
-![Waiting-Lobby](https://raw.githubusercontent.com/MCE-Plugins/MinigamesAPI/master/wiki/images/admin-waiting-lobby.png)
+![Waiting-Lobby](https://raw.githubusercontent.com/MysticCity/MinigamesAPI/master/wiki/images/admin-waiting-lobby.png)
 
 Go inside the waiting lobby building and type
 
@@ -48,8 +48,8 @@ Go inside the waiting lobby building and type
 You will receive message "Successfully set waiting lobby".
 
 Minigames needs information about the size of the waiting lobby. A low edge of the waiting lobby and a high edge excatly on the opposite corner.
-![Waiting-Lobby lower edge](https://raw.githubusercontent.com/MCE-Plugins/MinigamesAPI/master/wiki/images/admin-waiting-lobby-lowerbounds.png)
-![Waiting-Lobby higher edge](https://raw.githubusercontent.com/MCE-Plugins/MinigamesAPI/master/wiki/images/admin-waiting-lobby-higherbounds.png)
+![Waiting-Lobby lower edge](https://raw.githubusercontent.com/MysticCity/MinigamesAPI/master/wiki/images/admin-waiting-lobby-lowerbounds.png)
+![Waiting-Lobby higher edge](https://raw.githubusercontent.com/MysticCity/MinigamesAPI/master/wiki/images/admin-waiting-lobby-higherbounds.png)
 
 So we go to one lower edge of the building and type
 
@@ -66,7 +66,7 @@ Why do we need this bounds? Minigames-API ensures that the players cannot flee w
 ### Step 1: The arena itself
 
 For Snake we need some playing area, the arena. I create a new rectangular area and build walls.
-![Arena step 1](https://raw.githubusercontent.com/MCE-Plugins/MinigamesAPI/master/wiki/images/admin-arena-.step1.png)
+![Arena step 1](https://raw.githubusercontent.com/MysticCity/MinigamesAPI/master/wiki/images/admin-arena-.step1.png)
 
 Now I tell the Minigames-API the bounds of our arena. I am going to the first corner and type
 
@@ -82,7 +82,7 @@ On the opposite corner and about two blocks up *) I type.
 
 Now we will create some spawn points. The spawn points are the locations a player is ported when the match starts. I simply create some stone at the grass level so that we see the spawn points.
 
-![Arena step 2](https://raw.githubusercontent.com/MCE-Plugins/MinigamesAPI/master/wiki/images/admin-arena-.step2.png)
+![Arena step 2](https://raw.githubusercontent.com/MysticCity/MinigamesAPI/master/wiki/images/admin-arena-.step2.png)
 As you see I created 14 spawn points. That are many spawns for this small arena but it is only a sow case.
 
 Now create on each spawn point and type
