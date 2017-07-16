@@ -39,7 +39,7 @@ setupbeds [Arena]|setup|Adds beds for given arena to players inventory
 
 Use the "setupbeds <arena>" sub command to create the beds. you will get your beds in your inventory, one for each team color. Place them at the home base of the teams. After placing them you can remove them from inventory.
 
-Additionally you need the following blocks somewhere on the ground:
+Additionally you need the following blocks on the ground. Only blocks inside arena bounds are working. The arena is scanned for blocks during save command. So please save the arena to let the blocks spawn items:
 
 * hardened clay [#172](http://minecraft.gamepedia.com/Hardened_Clay)
 * iron block [#42](http://minecraft.gamepedia.com/Block_of_Iron)
