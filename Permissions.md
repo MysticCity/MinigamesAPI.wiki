@@ -2,7 +2,7 @@
 
 Permission path | Useful for | old path | Description
 --------|-----------|-----------|-----------
-ancient.core.kits.*|Players|ancient.kits.*|Permissions for the kits with given name. NOTICE: Existing installations of the games read the permission from classes.yml from property "config.kits.[Name].permission_node". In future versions the behaviour of this property will change. See https://github.com/MysticCity/MinigamesAPI/issues/88 for details.
+ancient.core.kits.*|Players|ancient.kits.*|Permissions for the kits with given name. See details below.
 ancient.core.guns.*|Players|ancient.guns.*|Permissions for the guns with given name. NOTICE: Existing installations of the games read the permission from guns.yml from property "config.guns.[Name].permission_node". In future versions the behaviour of this property will change. See https://github.com/MysticCity/MinigamesAPI/issues/87 for details.
 ancient.core.shop_items.*|Players|ancient.shop_item.*|Permissions for the shop items with given name. NOTICE: Existing installations of the games read the permission from shop.yml from property "config.shop_items.[Name].permission_node". In future versions the behaviour of this property will change. See https://github.com/MysticCity/MinigamesAPI/issues/89 for details.
 ancient.[game].*|-|[game].*|The permissions for the game with given name.
@@ -44,4 +44,10 @@ config.permissions_gun_prefix|ancient.core.guns|Prefix for the core gun permissi
 config.permissions_shop_prefix|ancient.core.shopitems|Prefix for the core shop item permissions
 config.permissions_game_prefix|ancient.|Prefix to build the game and arena permissions
 
+## Details for kit permissions
 
+The permissions are always read from classes.yml. The entries in config.yml only are defaults.
+
+If the kit in classes.yml sets "requires_permission" to false everyone is able to select the kit.
+
+Existing installations of the games read the permission from classes.yml from property "config.kits.[Name].permission_node". In future versions the behaviour of this property will change. See https://github.com/MysticCity/MinigamesAPI/issues/88 for details.
