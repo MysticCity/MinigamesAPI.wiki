@@ -82,4 +82,4 @@ After activating both modes the game will first choose a chest and after it the 
 - By using a '`=`' at the end of the item you can create a display name. Example: "`262*15=Sniper`" creates 15 arrows called 'Sniper'.
 - By using a '`#`' you can give one or more enchantments to your items.
 - Using a '`%`' at the end of the item lets you declare additional percentage values. This percentage value defaults to 100 (always part of the chest).
-- Enchantments are made of the enchantment name and the level. "`262*15#KNOCKBACK:2`" gives you a knockback arror of level 2.
+- Enchantments are made of the enchantment name and the level. "`262*15#KNOCKBACK:2`" gives you a knockback arrow of level 2.
