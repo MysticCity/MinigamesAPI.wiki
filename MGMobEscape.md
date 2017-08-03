@@ -68,7 +68,7 @@ config.yml|config.spawn_falling_blocks|true|True for animating the destroyed blo
 config.yml|config.all_living_players_win|true|True if all living players will no matter how far they were running. False to let only the finishing player win.
 config.yml|config.die_below_bedrock_level|false|True to let the players die below the bedrock Level (y == 100).
 config.yml|config.allow_player_pvp|true|True to allow player pvp during match
-config.yml|config.liquid_particles|false|True to create particles for liquids. Use with care because it may cause lags
+config.yml|config.liquid_particles|true|True to create particles for liquids. Set to false if getting lags with large water/lava lakes
 config.yml|config.block_blacklist|-|The minus sign means: Destroy all blocks (even bedrock). Otherwise add the blocks seperated by comma: "1:1,7" will not destroy granite and bedrock
 arenas.yml|arenas.<Name>.jumpFactor|1.3|Increase to let the player make higher jumps by using the iron axe. Notice: Making this value too high will let the players get fall damage and maybe the fall to death.
 arenas.yml|arenas.<Name>.falling_block_ratio|100|decrease the value if you have many blocks in your arena and if your players experience lags. For example a value of 50 will only spawn half amount of falling blocks.
