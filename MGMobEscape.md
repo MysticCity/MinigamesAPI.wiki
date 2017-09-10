@@ -51,6 +51,8 @@ This command will add a new flypoint. The monster will consequently fly to the f
 
 This command changes the monster you are using. Currently it supports an ender dragon and a wither.
 
+if you detect problems because players are "randomly" winning or losing you can enable a debug feature. In config.yml set debug_players to yes. Not you will see more log messages telling you what's going on and why players are winning/losing.
+
 ## Signs
 
 The game is internally called "mobescape".
