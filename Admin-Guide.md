@@ -159,7 +159,7 @@ Details about setting up spectating support is found on another [Wiki page](Admi
 
 ### Classes
 
-TODO
+Details about classs.yml can be found on another [Wiki page](Classes)
 
 ### Shop and economy Systems
 
