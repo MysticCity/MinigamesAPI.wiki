@@ -60,7 +60,7 @@ Welcome to the MinigamesAPI wiki!
 
 * [Bungee-Support](Bungee-Support)
 * [Spectating games - admins](Admin-Spectating)
-* [Classes - admins](Classes) (under progress)
+* [Classes - admins](Classes)
 * [Shop and economy](Shop) (under progress)
 * [Sign-Guide](Sign-Guide) (under progress)
 * [Hidden Features](Trivia-and-hidden-features) (under progress)
