@@ -183,7 +183,7 @@ TODO
 
 ### Holograms
 
-TODO
+See [Holograms wikipage](Holograms).
 
 ### MySQL-Support
 
